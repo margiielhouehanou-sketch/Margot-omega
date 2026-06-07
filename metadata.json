@@ -1,0 +1,10 @@
+{
+  "name": "Margot IA",
+  "description": "Margot est une IA locale hautement performante d'auto-apprentissage, spécialisée dans la création rapide d'e-books, l'analyse de niches, la facturation/statistiques Chariow et l'évaluation stratégique de marchés.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
